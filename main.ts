@@ -1,19 +1,19 @@
 // The Funniest Three-Word Production Outage Alert
 //
-// Entry: Rollback Failed Too (the escape hatch was decorative)
+// Entry: Rollback Needs Rollback (recursion reached production)
 //
-// Why this line: the three words are a genuine double-failure alert —
-// prod broke, and then the way back broke too. The parenthetical is the
-// second punchline, not an explanation: the escape hatch everyone counted
-// on turns out to have been painted on the wall the whole time. It dodges
-// the recycled outage memes (Friday deploys, DNS, "works on my machine")
-// and stays short enough to drop straight into a team chat at 3 a.m.
+// Why this line: revision tightens the double-failure alert into a loop —
+// prod broke, the rollback broke, and now the fix for the fix needs fixing.
+// The parenthetical is the second punchline, not an explanation: recursion
+// is the one bug every dev fears in code, and here it escaped into the
+// incident itself. It dodges the recycled outage memes (Friday deploys,
+// DNS, "works on my machine") and lands in one breath at 3 a.m.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, isAbsolute, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ENTRY = "Rollback Failed Too (the escape hatch was decorative)";
+const ENTRY = "Rollback Needs Rollback (recursion reached production)";
 
 // Resolve paths relative to this script, never process.cwd(), so the
 // grader can run us from anywhere.

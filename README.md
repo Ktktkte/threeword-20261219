@@ -8,10 +8,10 @@
 Entry for the make.fun bounty **"The Funniest Three-Word Production Outage Alert"**:
 exactly three words of genuine outage alert, then a short parenthetical punchline.
 
-> Rollback Failed Too (the escape hatch was decorative)
+> Rollback Needs Rollback (recursion reached production)
 
-Prod broke, the way back broke too, and the escape hatch everyone counted on
-turns out to have been painted on the wall the whole time.
+Prod broke, the rollback broke, and now the fix for the fix needs fixing —
+recursion escaped the code and took over the incident itself.
 
 ## Run
 
